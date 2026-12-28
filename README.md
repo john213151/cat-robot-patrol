@@ -1,6 +1,5 @@
 'cat-patroll-robot video'
 
-Copyright (c) 2026 김진욱. All rights reserved.
 
 https://github.com/user-attachments/assets/94a7a5e4-cdeb-454a-9b8f-f094609b8be2
 
@@ -95,3 +94,13 @@ https://github.com/user-attachments/assets/bfc62ef4-8523-4fd3-a7c5-485bc17f4e63
 └── user
     └── exe.py
 ```
+
+
+
+
+## License & Copyright
+Copyright © 2026 김진욱 (Jinuk Kim). All rights reserved.  
+All source code, hardware designs, and demonstration media in this repository are the intellectual property of the author. 
+Unauthorized reproduction or commercial use is strictly prohibited.
+
+Contact: [fryders.warth@gmail.com]
