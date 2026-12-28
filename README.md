@@ -1,5 +1,5 @@
 'cat-patroll-robot video'
-
+Copyright (c) 2026 김진욱. All rights reserved.
 
 https://github.com/user-attachments/assets/94a7a5e4-cdeb-454a-9b8f-f094609b8be2
 
