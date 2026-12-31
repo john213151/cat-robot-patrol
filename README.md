@@ -100,9 +100,3 @@ https://github.com/user-attachments/assets/bfc62ef4-8523-4fd3-a7c5-485bc17f4e63
 
 ## License & Copyright
 Copyright © 2026 김진욱 (Jinuk Kim). All rights reserved.  
-All source code, hardware designs, and demonstration media in this repository are the intellectual property of the author. 
-Unauthorized reproduction or commercial use is strictly prohibited.
-
-
-Contact: fryders.warth [at] gmail [dot] com
-
