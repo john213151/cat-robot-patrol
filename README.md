@@ -99,4 +99,4 @@ https://github.com/user-attachments/assets/bfc62ef4-8523-4fd3-a7c5-485bc17f4e63
 
 
 ## License & Copyright
-Copyright © 2026 김진욱 (Jinuk Kim). All rights reserved.  
+Copyright © 2026 john213151. All rights reserved.  
